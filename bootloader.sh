@@ -2,7 +2,7 @@
 
 sudo apt update -y && sudo apt upgrade -y
 
-rm -r /home/$(whoami)/lab-screens
+rm -rf /home/$(whoami)/lab-screens
 
 git clone https://github.com/49thSecurityDivision/lab-screens/
 
