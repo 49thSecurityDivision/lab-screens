@@ -10,7 +10,7 @@ cd /home/$(whoami)/lab-screens
 
 chmod +x *.sh
 
-if $(whoami) == "kali1"; then
+if [[ $(whoami) == "kali1" ]]; then
   ./49sdscreen1.sh
 else
   ./49sdscreen2.sh
