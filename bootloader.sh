@@ -2,6 +2,8 @@
 
 sudo apt update -y && sudo apt upgrade -y
 
+git clone https://github.com/49thSecurityDivision/lab-screens/
+
 if $(whoami) == "kali1"; then
   ./49sdscreen1.sh
 else
